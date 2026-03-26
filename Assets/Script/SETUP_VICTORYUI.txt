@@ -1,0 +1,33 @@
+VICTORY SCREEN SETUP INSTRUCTIONS
+====================================
+
+Two files have been created/updated for the victory screen:
+
+1. VictoryUI.cs - New script that displays a victory overlay when:
+   - Boss is defeated (HP <= 0)
+   - Player survives for 5 minutes
+
+2. Ingame.uxml - Updated with new VictoryOverlay containing:
+   - "VICTORY!" title in green
+   - Time Survived display
+   - Score display
+   - Highest Score display
+   - Restart button
+
+SETUP STEPS:
+1. In the Unity Editor, open your in-game scene
+2. Select the UIDocument GameObject that contains the Ingame.uxml
+3. Add the VictoryUI script as a component (drag VictoryUI.cs onto the inspector, or Add Component > VictoryUI)
+4. Save the scene
+
+The VictoryUI script will:
+- Auto-find the UIDocument if not on the same GameObject
+- Auto-find BossHealth and BossPhaseManager
+- Subscribe to boss defeated and survival events
+- Show the victory overlay with stats when victory conditions are met
+
+VICTORY CONDITIONS:
+- Victory trigger 1: Boss health drops to 0 or below
+- Victory trigger 2: Player survives the full 5 minutes without dying
+
+Both show the same victory screen with time survived, score, and highest score tracking.

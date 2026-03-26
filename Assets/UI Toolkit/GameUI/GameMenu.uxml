@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" schemaLocation="UnityEngine.UIElements UnityEngine.UIElements/UnityEngine.UIElements.xsd UnityEditor.UIElements UnityEditor.UIElements/UnityEditor.UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/GameUI/GameUI.uss?fileID=7433441132597879392&amp;guid=bf4b898191585724eb72280567fce998&amp;type=3#GameUI"/>
+    <ui:VisualElement name="VisualElement" class="main-container" style="position: relative;">
+        <ui:VisualElement name="VideoHolder" focusable="false" class="main-container" style="position: relative; align-items: center; justify-content: space-around; align-self: auto; align-content: flex-start;">
+            <ui:VisualElement name="Menu" class="center-panel" style="position: relative;">
+                <ui:Label text="Sun &amp; Moon" class="title"/>
+                <ui:VisualElement class="button-section">
+                    <ui:Button text="Choose Game Mode" name="GameModeButton" class="primary-button"/>
+                    <ui:VisualElement name="GameModePanel" class="mode-panel hidden">
+                        <ui:Button text="Survival Mode" name="SurvivalModeButton" class="mode-button"/>
+                        <ui:Button text="Obstacle Mode" name="ObstacleModeButton" class="mode-button"/>
+                    </ui:VisualElement>
+                    <ui:Label text="No mode selected" name="SelectedModeLabel" class="mode-label"/>
+                </ui:VisualElement>
+                <ui:Button text="Start Game" name="StartGameButton" enabled="false" class="primary-button disabled"/>
+                <ui:Button text="Exit Game" name="ExitGameButton" class="primary-button exit-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

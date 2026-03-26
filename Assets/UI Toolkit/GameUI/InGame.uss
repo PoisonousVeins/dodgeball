@@ -1,0 +1,11 @@
+#BossHealthBar {
+    background-color: rgba(50, 50, 50, 0.8);
+}
+
+#BossHealthBar #unity-progress-bar {
+    background-color: rgb(255, 246, 0);
+}
+
+#BossHealthBar #unity-dragger {
+    background-color: rgb(255, 0, 0);
+}
