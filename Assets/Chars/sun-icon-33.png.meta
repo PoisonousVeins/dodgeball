@@ -1,0 +1,212 @@
+fileFormatVersion: 2
+guid: 40cbd08a26791e541bcc4a091e77d7ce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3604081760898149848
+    second: sun-icon-33_0
+  - first:
+      213: 7462494909869921278
+    second: sun-icon-33_1
+  - first:
+      213: -4459288715704272780
+    second: sun-icon-33_2
+  - first:
+      213: 7773495555382720204
+    second: sun-icon-33_3
+  - first:
+      213: -1807499861096868377
+    second: sun-icon-33_4
+  - first:
+      213: -2049567262361633704
+    second: sun-icon-33_5
+  - first:
+      213: -4922000151186398128
+    second: sun-icon-33_6
+  - first:
+      213: -7608183425922824619
+    second: sun-icon-33_7
+  - first:
+      213: -6165622273041754811
+    second: sun-icon-33_8
+  - first:
+      213: 3471435013759417528
+    second: sun-icon-33_9
+  - first:
+      213: -639757041247153142
+    second: sun-icon-33_10
+  - first:
+      213: 7566024739200134547
+    second: sun-icon-33_11
+  - first:
+      213: 4341522174039291466
+    second: sun-icon-33_12
+  - first:
+      213: -8109393660585364364
+    second: sun-icon-33_13
+  - first:
+      213: -5135632018726469093
+    second: sun-icon-33_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.4825, y: 0.5055487}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sun-icon-33_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1600
+        height: 1622
+      alignment: 9
+      pivot: {x: 0.48, y: 0.51}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd6ccb2445440230800000000000000
+      internalID: 3604081760898149848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 570918f3d91557847b1006b993d497fc
+    internalID: -1991693962
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sun-icon-33_0: 3604081760898149848
+      sun-icon-33_1: 7462494909869921278
+      sun-icon-33_10: -639757041247153142
+      sun-icon-33_11: 7566024739200134547
+      sun-icon-33_12: 4341522174039291466
+      sun-icon-33_13: -8109393660585364364
+      sun-icon-33_14: -5135632018726469093
+      sun-icon-33_2: -4459288715704272780
+      sun-icon-33_3: 7773495555382720204
+      sun-icon-33_4: -1807499861096868377
+      sun-icon-33_5: -2049567262361633704
+      sun-icon-33_6: -4922000151186398128
+      sun-icon-33_7: -7608183425922824619
+      sun-icon-33_8: -6165622273041754811
+      sun-icon-33_9: 3471435013759417528
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
